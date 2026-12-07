@@ -4,12 +4,12 @@ import heapq
 NaN = float('nan')
 
 distances = [
-    [0,   NaN, 2,   NaN, 42,  12 ],
-    [50,  0,   21,  20,  16,  NaN],
-    [2,   21,  0,   51,  40,  NaN],
-    [19,  20,  NaN, 0,   42,  NaN],
-    [42,  NaN, 40,  42,  0,   NaN],
-    [12,  NaN, 22,  20,  43,  0  ]
+    [0, float('NaN'), float('2'), float('NaN'), float('42'), float('12')],
+    [float('50'), 0, float('21'), float('20'), float('16'), float('NaN')],
+    [float('2'), float('21'), 0, float('51'), float('40'), float('NaN')],
+    [float('19'), float('20'), float('NaN'), 0, float('42'), float('NaN')],
+    [float('42'), float('NaN'), float(' 40'), float(' 42'), 0, float(' NaN')],
+    [float(' 12'), float(' NaN'), float(' 22'), float(' 20'), float(' 43'), 0]
 ]
 
 nodes = ['A', 'B', 'C', 'D', 'E', 'F']
